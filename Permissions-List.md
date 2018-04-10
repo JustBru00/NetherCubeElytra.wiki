@@ -7,3 +7,6 @@ Permission for others: nethercubeelytra.elytrabalance.others
 
 ### /elytraadmin
 Basic Permission: nethercubeelytra.elytraadmin
+
+### /elytralobby
+Basic Permission: nethercubeelytra.elytralobby
